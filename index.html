@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio Matheus Bertoni</title>
+  <meta name="description" content="Portfólio de Matheus Bertoni, estudante de Sistemas de Informação e desenvolvedor em formação.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Barra lateral: foto, redes e contato -->
+    <aside class="bio">
+      <h2 class="bio__nome">Matheus Bertoni</h2>
+      <img class="bio__foto" src="img/foto.jpg" alt="Foto de Matheus Bertoni"
+           onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%232a3a55%27/%3E%3Ctext x=%2750%27 y=%2762%27 font-size=%2740%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27sans-serif%27%3EMB%3C/text%3E%3C/svg%3E'">
+      <p class="bio__texto">Olá, eu sou Matheus Bertoni e estou aprendendo a ser desenvolvedor.</p>
+      <p class="bio__boasvindas">Seja bem-vindo!</p>
+
+      <ul class="bio__redes">
+        <li><a href="https://github.com/matheusbertoni-lab" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        </a></li>
+        <li><a href="https://www.linkedin.com/in/matheusbertoni/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+        </a></li>
+      </ul>
+
+      <a class="bio__email" href="mailto:matheusdeoliveirabertoni@gmail.com">matheusdeoliveirabertoni@gmail.com</a>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo">
+      <!-- Apresentação -->
+      <section class="apresentacao">
+        <h1>Matheus Bertoni</h1>
+        <h2>Desenvolvedor em formação</h2>
+        <p>Estudo Sistemas de Informação e gosto de aprender programação construindo projetos reais. Meu projeto atual é um sistema de chamados (helpdesk) completo, com back-end em Node.js, banco MySQL e front-end em React.</p>
+        <p>Estou sempre praticando para escrever código cada vez mais limpo e organizado.</p>
+        <a class="botao" href="#projetos">Ver projetos</a>
+      </section>
+
+      <!-- Skills -->
+      <section class="skills">
+        <h2>Minhas skills</h2>
+        <p class="skills__sub">Conheça as tecnologias que eu uso.</p>
+
+        <div class="skills__grade">
+          <div>
+            <h3>Front-end</h3>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+          <div>
+            <h3>Back-end</h3>
+            <ul class="tags"><li>Node.js</li><li>Express</li></ul>
+          </div>
+          <div>
+            <h3>Banco de dados</h3>
+            <ul class="tags"><li>MySQL</li></ul>
+          </div>
+          <div>
+            <h3>Frameworks</h3>
+            <ul class="tags"><li>React</li><li>Vite</li></ul>
+          </div>
+          <div>
+            <h3>Ferramentas</h3>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projetos -->
+      <section class="projetos" id="projetos">
+        <h2>Projetos</h2>
+        <article class="projeto">
+          <h3>Helpdesk</h3>
+          <p>Sistema de chamados com login por perfil, prazos por prioridade, anexos, comentários, avaliação do atendimento e painel do administrador.</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>MySQL</li><li>React</li></ul>
+          <a class="botao botao--sec" href="https://github.com/matheusbertoni-lab/helpdesk" target="_blank" rel="noopener">Ver no GitHub</a>
+        </article>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
